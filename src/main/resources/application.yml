@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: app
+  main:
+    banner-mode: console
+
+rag:
+  root-folder: ./
+  scan-depth: 8
+  vector-search-limit: 10
+  default-question: "Summarize discovered services and dependencies."
+  tokenizer-path: "c:/dev/tokenizer"
+  embeder-path: "c:/dev/embeder"
